@@ -61,6 +61,7 @@ By studying [Quantum Compilation](https://arxiv.org/abs/2112.00187) written by M
 + [Deep Optimization of Quantum Program](https://arxiv.org/abs/2309.05157) Campbell et al. [[GitHub]](https://github.com/Infleqtion/client-superstaq) <img src="https://img.shields.io/badge/QCE-2023-green.svg">
 + [A Generalized Block-wise Compiler Optimization Framework for Quantum Simulation Kernels](https://arxiv.org/abs/2109.03371) Gushu Li et al. [[Youtube]](https://youtu.be/lXFVkBlh9_Q?si=y_d4SgUwWQPwerch) <img src="https://img.shields.io/badge/ASPLOS-2022-green.svg">
 + [Qubit Allocation](https://hal.science/hal-01655951/file/Siraichi_QubitAllocation_CGO18.pdf) Marcos Siraichi et al.  <img src="https://img.shields.io/badge/CGO-2018-green.svg"> 
++ [QForge](https://github.com/nazeeh111/QForge) - Compile fixed-point nonlinear functions to reversible quantum circuits with checkable error bounds and resource reports.
 
 
 
